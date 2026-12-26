@@ -6,7 +6,7 @@ Which household and property characteristics have the greatest influence on mont
 
 ## Question
 
-**Main question:** what drives household electricity bills?
+**Main question:** What drives household electricity bills?
 
 Sub-questions:
 
@@ -41,7 +41,7 @@ Sub-questions:
 
 ## Approach
 
-The notebook `electricity_bills_regression_analysis.ipynb` follows these steps:
+The notebook `ElectricityBills_Regression_Analysis.ipynb` follows these steps:
 
 0. Setup
 1. Load data
@@ -176,13 +176,13 @@ The number of adults has by far the largest effect. For the binary variables (`m
    ```
    pip install pandas numpy scipy statsmodels matplotlib seaborn jupyter
    ```
-3. Open `electricity_bills_regression_analysis.ipynb` and choose **Restart Kernel and Run All**. The tables and chart are saved to an `outputs/` folder.
+3. Open `ElectricityBills_Regression_Analysis.ipynb` and choose **Restart Kernel and Run All**. The tables and chart are saved to an `outputs/` folder.
 
 ## Repository structure
 
 ```
 .
-├── electricity_bills_regression_analysis.ipynb
+├── ElectricityBills_Regression_Analysis.ipynb
 ├── electricity.dta
 ├── outputs/
 │   ├── coefficients.png
